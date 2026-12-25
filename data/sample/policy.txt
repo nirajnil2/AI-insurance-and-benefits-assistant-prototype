@@ -1,0 +1,7 @@
+SAMPLE HEALTH POLICY (fictional)
+Sum insured: INR 500,000 per policy year.
+Hospitalisation is covered after an initial waiting period of 30 days. Accidents are covered from day one.
+Maternity is covered up to INR 50,000 after a waiting period of 24 months.
+Pre-existing diseases are covered after 36 months.
+Exclusions: cosmetic surgery and dental treatment unless caused by an accident.
+Claims must be notified within 48 hours of emergency admission.

@@ -1,0 +1,7 @@
+streamlit>=1.36
+google-genai
+pypdf
+python-docx
+scikit-learn
+python-dotenv
+pytest
